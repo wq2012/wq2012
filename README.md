@@ -6,7 +6,7 @@ I currently work on **Gemini Audio** in the **GenAI** department at Google DeepM
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=cB62SPcAAAAJ)
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-100%2B_Models-FFD21E?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co/wq2012)
-[![ORCID](https://img.shields.io/badge/ORCID-0000--0001--5483--0243-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-5483-0243)
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0003--1314--0902-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0003-1314-0902)
 [![Website](https://img.shields.io/badge/Website-wangquan.me-2563EB?style=flat)](https://wangquan.me/)
 [![Full CV](https://img.shields.io/badge/Full_CV-Publications_%26_Media-111827?style=flat)](https://wq2012.github.io/CurriculumVitae/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wangquan/)
